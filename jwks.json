@@ -1,12 +1,12 @@
 {
-  "keys": [
-    {
-      "e": "AQAB",
-      "kid": "my-key-id",
-      "kty": "RSA",
-      "n": "tM4-D9NTwzIUw9_Wfovar85LEkvAr-N0Xc4daJxLXFe8Go9dWrA8bp29wsXuK5C9KSiwzd6o2Fbggtl7O6RrrOfC9okSU1v7HDDzPq5nsLvrPKwi_-9de7oxaJouTpzRdmmae1yzyjfeVcBS3ufRio6e2UA3xUNlOerpkjA0GdHe5tV_DvFlsw4f3g3f0r6-WboNbyxyp78tJrmXh16kgp_dNfTAssf8hJS3dnV01gN9ZK4ra17srckmBzIsTJI6LIbbV9LSxcwflhGXwUJAI3XYX8H0miAEQvsoFgGDVOa4o2thk19hoDoufcMT6H5Q0H84ARf7SMXDpoqFmCxodQ",
-      "use": "sig",
-      "alg": "RS256"
-    }
-  ]
+  "alg": "RS384",
+  "e": "AQAB",
+  "ext": true,
+  "key_ops": [
+    "verify"
+  ],
+  "kty": "RSA",
+  "n": "6LXq6yH-w20Aeq9YZros9RDPbEAT_UR9agGVROJH-FhLnIQdyrR0t7zGMNq7kIIaXKz05thcH-R0cNsatORjH8Ywm3_RdBMbfy4fhu0Cb7mOTfSUXij4aNlT66QM6rnBa4xner4quRnHLaQCPyma2NhlMEG06izgkeEPQ_af_inoKXf0rJTfMas_ccbD94WWFuxU2q-sM1gaAoS1L0pVFMax_VsJ1RXRWEl9IMzaiOMzQgl4HwrfxYYZO0ztgNgUOXFbd5ThjObnvdDGwBfgYE86lP96GyrNZwo4fadMDS30gQcF4jxKjFYDI_EqIPhM0n6BphLVyknnUOL8fwVyjjLB6fpP4w7rTkXQZN7KHQo4KZ5sxu5g7xkVe_KAnZZnZA7v56dwagTOvP-lr05pbkA-hJ8KqKwXcTP2YcSKh48bk2xNi6OBOOLCBr_RLOFn6ZzSBM7QHFPz-DvBm-vIEPIuuA0dE2qcPg-2WTX--xNmlRXfhqbITfTQIqCoySDz",
+  "kid": "my-serent-key-id",
+  "use": "sig"
 }
